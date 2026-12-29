@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LemeFinancas" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/nu_purple_start</item>
+        <item name="android:statusBarColor">@color/bg_soft</item>
+        <item name="android:navigationBarColor">@color/card_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/bg_soft</item>
+    </style>
+</resources>

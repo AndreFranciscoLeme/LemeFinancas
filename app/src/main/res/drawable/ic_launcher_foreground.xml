@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean white wallet + rising bar icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,36 L72,36 C76.4,36 80,39.6 80,44 L80,68 C80,72.4 76.4,76 72,76 L32,76 C27.6,76 24,72.4 24,68 L24,42 C24,38.7 26.7,36 30,36 Z" />
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M60,52 L80,52 L80,62 L60,62 C57.2,62 55,59.8 55,57 C55,54.2 57.2,52 60,52 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,55 A2,2 0 1,0 62,59 A2,2 0 1,0 62,55 Z" />
+</vector>
